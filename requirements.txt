@@ -1,0 +1,6 @@
+Flask==3.0.3
+PyJWT==2.9.0
+cryptography==42.0.8
+argon2-cffi==23.1.0
+pytest==8.3.2
+pytest-cov==5.0.0
